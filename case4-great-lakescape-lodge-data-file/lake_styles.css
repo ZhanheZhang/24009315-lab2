@@ -1,0 +1,122 @@
+﻿@charset "utf-8";
+
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: Zhanhe Zhang
+   Date:   
+   
+   Filename: lake_styles.css
+
+*/
+body {
+   background-color: #CBCC8A;
+}
+#leftcol {
+   background-color: black;
+   color: white;
+}
+
+#rightcol {
+   background-color: #582D5A;
+   color: white;
+   margin: 0;
+   /* height: 1165px; */
+}
+
+#rightcol nav {
+   margin-left: 50px;
+}
+
+header > nav {
+   background-color: #774B76;
+}
+
+header > nav a {
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+
+aside:nth-of-type(1) {
+   background-color: #E3A28E;
+}
+
+aside:nth-of-type(2) {
+   background-color: #D1BB72;
+}
+
+footer {
+   background-color: #4D464E;
+   color: #E0E4E7;
+   text-align: center;
+}
+
+#leftcol > h1 {
+   font-family: cac;
+   margin-bottom: 10px;
+   margin-top: 10px;
+   margin-left: 10px;
+   font-size: 50px;
+   font-weight: 100;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+#rightcol ul li {
+   list-style-type: none;
+}
+
+#rightcol > nav h2 {
+   font-family: dob;
+   font-size: 30px;
+}
+
+#rightcol nav ul li {
+   opacity: 0.5;
+}
+blockquote {
+   margin-top: 80px;
+   font-size: 20px;
+   color: #BF7BCE;
+}
+@font-face {
+   font-family: cac;
+   src: url(./cac_champagne.woff);
+}
+
+@font-face {
+   font-family: dob;
+   src: url(./DobkinPlain.woff);
+}
+
+section#leftcol img {
+	width: 100%;
+	display: block;
+}
+
+aside h1 {
+	text-align: center;
+}
+
+aside:nth-of-type(1) a {
+   color: #F1B0C8;
+}
+
+.clearfix::after {
+	clear: both;
+	content: "";
+	display: table;
+}
+
+nav a:hover {
+  color: red; 
+  font-size: large;
+  background-color: #fff;
+  padding: 1px;
+}
